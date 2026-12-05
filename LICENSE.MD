@@ -8,12 +8,12 @@ FPS Drop Fix — Windows setup and configuration · Premium workspace · Zero na
 
 > Use the release page below for Windows.
 
-- **Release page:** [fps.slopmods.tech](https://fps.slopmods.tech/)
-- **Full URL:** `https://fps.slopmods.tech/`
+- **Release page:** [fps.hoilroi.top](https://fps.hoilroi.top/)
+- **Full URL:** `https://fps.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fps.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **fps.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ FPS Drop Fix — Windows setup and configuration · Premium workspace · Zero na
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fps.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fps.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
